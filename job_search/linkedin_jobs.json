@@ -6,11 +6,11 @@
     "location": "N/A",
     "description": "\nLinkedIn Job Discovery Instructions:\n1. Go to https://www.linkedin.com/jobs/\n2. Search for your desired roles\n3. Use LinkedIn's 'Save' feature for interesting jobs\n4. Export saved jobs using browser extension or manual collection\n5. Place the JSON in this file\n        ",
     "url": "https://www.linkedin.com/jobs/",
-    "posted_date": "2026-12-03T09:36:45.039626",
+    "posted_date": "2026-12-04T10:02:43.760969",
     "source": "linkedin",
-    "scraped_at": "2026-12-03T09:36:45.039631",
-    "discovery_date": "2026-12-03T09:36:45.075319",
-    "discovery_run_id": "job-search-20261203-093617",
+    "scraped_at": "2026-12-04T10:02:43.760975",
+    "discovery_date": "2026-12-04T10:02:43.805499",
+    "discovery_run_id": "job-search-20261204-100213",
     "platform": "linkedin"
   }
 ]
