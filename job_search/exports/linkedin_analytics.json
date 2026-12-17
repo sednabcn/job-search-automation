@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16T23:37:56.794396",
+  "date": "2026-12-17T21:36:44.568982",
   "overall": {
-    "total_targets": 9375,
+    "total_targets": 9387,
     "total_campaigns": 0,
     "active_conversations": 0,
     "response_rate": 0.0
   },
   "by_status": {
-    "queued": 9375,
+    "queued": 9387,
     "pending": 0,
     "connected": 0,
     "rejected": 0
