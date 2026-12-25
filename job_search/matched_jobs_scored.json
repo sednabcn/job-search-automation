@@ -1,7 +1,9 @@
 {
-  "scored_at": "2026-12-25T05:36:38.922456",
-  "total_jobs": 0,
-  "min_score_threshold": 70,
+  "scored_at": "2026-12-25T13:01:16.124198",
+  "total_jobs": 101,
+  "scored_jobs": 101,
+  "filtered_jobs": 0,
+  "min_score": 70.0,
   "top_matches": [],
-  "all_jobs": []
+  "jobs": []
 }
