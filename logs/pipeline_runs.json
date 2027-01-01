@@ -1,17 +1,5 @@
 [
   {
-    "run_id": "job-search-20261106-003659",
-    "timestamp": "2026-11-06T00:36:59Z",
-    "mode": "full",
-    "platforms": "linkedin,glassdoor,indeed,reed",
-    "status": {
-      "initialize": "success",
-      "discovery": "success",
-      "keyword_extraction": "skipped",
-      "matching": "success"
-    }
-  },
-  {
     "run_id": "job-search-20261106-152814",
     "timestamp": "2026-11-06T15:28:14Z",
     "mode": "full",
@@ -1190,6 +1178,18 @@
   {
     "run_id": "job-search-20270101-010050",
     "timestamp": "2027-01-01T01:00:50Z",
+    "mode": "full",
+    "platforms": "linkedin,glassdoor,indeed,reed",
+    "status": {
+      "initialize": "success",
+      "discovery": "success",
+      "keyword_extraction": "skipped",
+      "matching": "success"
+    }
+  },
+  {
+    "run_id": "job-search-20270101-161304",
+    "timestamp": "2027-01-01T16:13:04Z",
     "mode": "full",
     "platforms": "linkedin,glassdoor,indeed,reed",
     "status": {
